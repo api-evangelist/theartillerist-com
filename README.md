@@ -1,4 +1,4 @@
-# theartillerist-com
+# The Artillerist
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,122 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-theartillerist-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://theartillerist.com/
+The Artillerist is an independent art publication offering guides, buying advice, artist spotlights, and resources to help artists build sustainable creative careers. It provides practical articles, research services, and a paid API for company intelligence and commission pricing data, targeting artists, illustrators, and designers seeking informed decisions in the evolving art market.
+
+**Areas:** Company · Art · Publication · Guides · Artists
+
+## The Artillerist on APIs.io
+
+Everything profiled for The Artillerist is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/theartillerist-com/](https://apis.io/providers/theartillerist-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [The Artillerist Commission Quotes API](https://apis.io/apis/theartillerist-com/theartillerist-com-commission-quotes-api/) — The Commission Quotes API from The Artillerist — 5 operation(s) for commission quotes.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [The Artillerist Agentic Access](https://apis.io/agentic-access/theartillerist-com/theartillerist-com-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Theartillerist Com Context](https://apis.io/jsonld/theartillerist-com/theartillerist-com-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [The Artillerist Commission Quotes Overlay](https://apis.io/overlays/theartillerist-com/theartillerist-com-commission-quotes-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [The Artillerist API Rules](https://apis.io/rules/theartillerist-com/theartillerist-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [The Artillerist Authentication](https://apis.io/security/theartillerist-com/theartillerist-com-authentication/)
+- [The Artillerist Domain Security](https://apis.io/security/theartillerist-com/theartillerist-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [The Artillerist Plans Pricing](https://apis.io/plans/theartillerist-com/theartillerist-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://theartillerist.com/)
+- [Documentation](https://theartillerist.com/agent-services)
+- [Getting started](https://theartillerist.com/about)
+- [API reference](https://theartillerist.com/api/v1/intelligence/company-snapshot/example.json)
+- [Blog](https://theartillerist.com/category.php?slug=guides)
+- [Privacy policy](https://theartillerist.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 42.2** — developing · rubric 0.27.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 58.3 |
+| Contract quality | 41.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 49.3 |
+| Access clarity | 29.5 |
+
+**Agent readiness 30.5** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/theartillerist-com/](https://apis.io/providers/theartillerist-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for The Artillerist: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/theartillerist-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
